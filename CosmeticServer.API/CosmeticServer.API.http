@@ -1,0 +1,6 @@
+@CosmeticServer.API_HostAddress = http://localhost:5102
+
+GET {{CosmeticServer.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
